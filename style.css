@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 10px;
+  padding: 0;
+  background: #f4f4f4;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 10px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+input, button {
+  padding: 8px;
+  margin: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+  border: none;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.budget-input,
+.add-expense,
+.filters,
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+/*.expense-header { #Expense Header is under development
+  font-weight: bold;
+  border-bottom: 2px solid #ccc;
+  background-color: #f4f4f4;
+  align-items: center;
+}
+
+.expense-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr 1fr auto auto;
+  gap: 5px;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+  align-items: center;
+}
+*/
+
+.expense-header,
+.expense-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr 1fr auto auto;
+  gap: 6px;
+  padding: 8px;
+  align-items: center;
+}
+
+.expense-header {
+  font-weight: bold;
+  border-bottom: 2px solid #ccc;
+  background-color: #f4f4f4;
+}
+
+.expense-item {
+  border-bottom: 1px solid #ddd;
+}
+/*hanggang dito lang*/
+
+.tip {
+  margin-top: 20px;
+  font-style: italic;
+  text-align: center;
+}
+
+#show-more {
+  display: block;
+  margin: 10px auto;
+}
